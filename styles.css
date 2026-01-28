@@ -1,0 +1,80 @@
+/* 11 and 12 were just completing the template file and notifying the proctor/*  */
+/* 13. create a css file in the same folder */ */
+/* 14. write the rules for the body this is 18 too */
+body{
+    display: flex;
+    flex-direction:column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    background-color: whatever it requires;
+
+    color: color;
+    font-size: 100%;
+    font-family: font requested;
+}
+
+/* 15. write the rules for Heading 1 */
+h1{
+    font-size: whatever it requires;
+    color: whatever it requires;
+    text-align: whatever it requires;
+}
+
+/* 16. write the rules for Heading 2 */
+h2{
+    font-size: whatever it requires;
+    color: whatever it requires;
+    text-align: whatever it requires;
+}
+
+/* 17. write the rules for blockquote */
+blockquote{
+    font-style: whatever it wants;
+}
+
+/* 19. write the rules for article */
+article{
+    background-color: whatever it wants ;
+    width: whatever it wants ;
+    padding: whatever it wants ;
+}
+
+/* 20. write the rules for the pseudo-class statements for the links */
+a:link{
+    color: whatever;
+}
+a:visited{
+    color: whatever;
+}
+a:hover{
+    color: whatever;
+}
+a:active{
+    color: whatever;
+}
+
+/* 21. write the rules for the navigation bar */
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    font-size: 100%;
+}
+/* nav items will probably be one inline row which means in one horizontal row */
+
+a{
+    text-decoration: none;
+}
+/* 22. link this stylesheet to the template file */
+/* 23 and 24 are completing this job */
+
+/* relates to index.html img1 number 30 */
+img1{
+    width: ;
+    height: ;
+    margin: ;
+    float: ;
+}
+
+
